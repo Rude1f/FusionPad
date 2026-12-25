@@ -21,3 +21,15 @@ Con SHARE (SELECT) activas o desactivas el modo mando.
 ## Créditos
 - FusionPad: Rudelf
 - Traducción al español: Unbane
+
+## Descargas
+
+**Importante:**
+- Antes de instalar MelonLoader, guarda una copia del `version.dll` del juego, o podrías perder el español.
+- No descargues "Source code": ahí no está el mod.
+
+| Archivo | Plataforma | Descarga |
+|---|---|---|
+| **FusionPad v1.10.6** (el mod) | PC | [Descargar](https://github.com/Rude1f/FusionPad/releases/download/v1.10.6/FusionPad-v1.10.6.zip) |
+| **MelonLoader 0.7.3** (necesario) | PC | [GitHub](https://github.com/LavaGang/MelonLoader/releases) |
+| **PvZ Fusion 4.2 en español**, de Unbane | PC | Discord "PVZ: Fusion Fans", canal `other-version-mods` |
