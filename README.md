@@ -13,7 +13,7 @@ Autor: Rudelf
 2. Instala MelonLoader 0.7.3 en el juego.
 3. Cambia el nombre del `version.dll` de MelonLoader a `winmm.dll`.
 4. Devuelve a la carpeta del juego el `version.dll` que guardaste.
-5. Descarga el zip de FusionPad desde "Releases" y extráelo en la carpeta del juego.
+5. Descarga el zip de FusionPad desde "Releases" y extráelo en la carpeta Mods del juego.
 6. Conecta el mando y abre el juego.
 
 Con SHARE (SELECT) activas o desactivas el modo mando.
