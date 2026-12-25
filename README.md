@@ -1,6 +1,5 @@
 # FusionPad
 Mod para jugar PvZ Fusion 4.2 en español (PC) con mando de PS4.
-Autor: Rudelf
 
 ## Requisitos
 - PvZ Fusion 4.2 en español de **Unbane**, disponible en el Discord
@@ -32,4 +31,4 @@ Con SHARE (SELECT) activas o desactivas el modo mando.
 |---|---|---|
 | **FusionPad v1.10.6** (el mod) | PC | [Descargar](https://github.com/Rude1f/FusionPad/releases/download/v1.10.6/FusionPad-v1.10.6.zip) |
 | **MelonLoader 0.7.3** (necesario) | PC | [GitHub](https://github.com/LavaGang/MelonLoader/releases) |
-| **PvZ Fusion 4.2 en español**, de Unbane | PC | Discord "PVZ: Fusion Fans", canal `other-version-mods` |
+| **PvZ Fusion 4.2 en español**, de Unbane | PC | [Discord](https://discord.gg/pvzfusion), canal `other-version-mods` |
